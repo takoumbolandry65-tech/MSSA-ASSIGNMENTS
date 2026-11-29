@@ -1,13 +1,13 @@
 ﻿using System;
 
 
+
 public abstract class Shape
 {
     public int Id { get; set; }
     public string Name { get; set; } = "";
     public string Color { get; set; } = "";
 
-    // Abstract method
     public abstract double CalculateArea();
 }
 
@@ -33,7 +33,7 @@ public class Square : Shape
     }
 }
 
-// Main 
+// Main
 public class Program
 {
     public static void Main(string[] args)
@@ -42,7 +42,7 @@ public class Program
         Console.WriteLine("2. Square");
 
         Console.Write("Enter your choice: ");
-        int choice = int.Parse(Console.ReadLine());
+        int choice = int.Parse(Console.ReadLine()!);
 
         Shape shape;
 
@@ -52,7 +52,7 @@ public class Program
                 Circle circle = new Circle();
 
                 Console.Write("Enter radius: ");
-                circle.Radius = double.Parse(Console.ReadLine() ??);
+                circle.Radius = double.Parse(Console.ReadLine()!);
 
                 shape = circle;
                 break;
@@ -61,7 +61,7 @@ public class Program
                 Square square = new Square();
 
                 Console.Write("Enter side: ");
-                square.Side = double.Parse(Console.ReadLine());
+                square.Side = double.Parse(Console.ReadLine()!);
 
                 shape = square;
                 break;
@@ -71,6 +71,19 @@ public class Program
                 return;
         }
 
-        Console.WriteLine("Area: " + shape.CalculateArea());
+        Console.Write("Enter ID: ");
+        shape.Id = int.Parse(Console.ReadLine()!);
+
+        Console.Write("Enter Name: ");
+        shape.Name = Console.ReadLine() ?? "";
+
+        Console.Write("Enter Color: ");
+        shape.Color = Console.ReadLine() ?? "";
+
+        Console.WriteLine("\nSHAPE DETAILS");
+        Console.WriteLine("ID: " + shape.Id);
+        Console.WriteLine("Name: " + shape.Name);
+        Console.WriteLine("Color: " + shape.Color);
+        Console.WriteLine("Area: " + shape.CalculateArea().ToString("F2"));
     }
 }

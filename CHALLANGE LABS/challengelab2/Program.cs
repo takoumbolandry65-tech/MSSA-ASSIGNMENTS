@@ -1,4 +1,4 @@
-﻿Console.Write("Enter temperature in Fahrenheit: ");
+﻿Console.Write("Please enter temperature in Fahrenheit: ");
 int temp = int.Parse(Console.ReadLine());
 
 if (temp <= 10)
