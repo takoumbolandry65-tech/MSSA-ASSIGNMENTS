@@ -50,3 +50,12 @@ class Program
         // DISPLAY "Enter radius of second circle"
         Console.WriteLine("Enter radius of second circle:");
         double radius2 = double.Parse(Console.ReadLine()!);
+        Circle circle1 = new Circle(radius1);
+        Circle circle2 = new Circle(radius2);
+    double areaSum = circle1 + circle2;
+        double areaDifference = circle1 - circle2;
+
+        Console.WriteLine($"Sum of the areas: {areaSum:F2}");
+        Console.WriteLine($"Difference of the areas: {areaDifference:F2}");
+    }
+}
