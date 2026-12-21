@@ -25,7 +25,7 @@ class Program
             p[left] = p[right];
             p[right] = temp;
 
-            // Move towards the middle
+           
         left++;
         right--;
         }
