@@ -15,8 +15,8 @@ as part of the Microsoft Software & Systems Academy
 - Simplify equipment inventory management.
 - Track equipment availability and status.
 - Maintain transaction history.
-- Demonstrate object-oriented programming principles.
-- Provide a user-friendly graphical interface.
+- Demonstrate object oriented programming principles.
+- Provide a user friendly graphical interface.
 
 ## Features
 
@@ -34,8 +34,6 @@ as part of the Microsoft Software & Systems Academy
 - C#
 - .NET 10
 - Windows Forms
-- LINQ
-- System.Text.Json
 - Visual Studio
 - Git and GitHub
 
@@ -62,7 +60,6 @@ business logic, data models, and local storage.
 - Presentation Layer: Windows Forms
 - Business Logic: InventoryManager
 - Model Layer: Equipment and Transaction classes
-- Data Storage: JSON files
 
 ```mermaid
 flowchart TD
@@ -87,17 +84,13 @@ flowchart TD
 - Microsoft Graph API integration
 - Microsoft Entra ID authentication
 - SQL Server database integration
-- Power BI reporting
 - QR code sign-out demonstration
 - Cloud deployment
-
-## Disclaimer
-
-This application is an educational prototype.
-It uses fictional equipment records and is not
-an official military information system.
 
 ## Author
 
 Sinedje Takoumbo Landry
+<<<<<<< HEAD
 
+=======
+>>>>>>> 07c079c5a7c4806266ceb2d811d3a336203096f3
