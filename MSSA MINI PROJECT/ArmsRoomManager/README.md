@@ -34,8 +34,6 @@ as part of the Microsoft Software & Systems Academy
 - C#
 - .NET 10
 - Windows Forms
-- LINQ
-- System.Text.Json
 - Visual Studio
 - Git and GitHub
 
@@ -87,19 +85,9 @@ flowchart TD
 - Microsoft Graph API integration
 - Microsoft Entra ID authentication
 - SQL Server database integration
-- Power BI reporting
 - QR code sign-out demonstration
 - Cloud deployment
-
-## Disclaimer
-
-This application is an educational prototype.
-It uses fictional equipment records and is not
-an official military information system.
 
 ## Author
 
 Sinedje Takoumbo Landry
-
-Microsoft Software & Systems Academy (MSSA)
-Cloud Applications Development — CCAD24
