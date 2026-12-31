@@ -90,7 +90,4 @@ flowchart TD
 ## Author
 
 Sinedje Takoumbo Landry
-<<<<<<< HEAD
 
-=======
->>>>>>> 07c079c5a7c4806266ceb2d811d3a336203096f3
