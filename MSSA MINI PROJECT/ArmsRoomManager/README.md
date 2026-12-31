@@ -101,5 +101,3 @@ an official military information system.
 
 Sinedje Takoumbo Landry
 
-Microsoft Software & Systems Academy (MSSA)
-Cloud Applications Development — CCAD24
