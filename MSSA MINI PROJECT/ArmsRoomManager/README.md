@@ -15,8 +15,8 @@ as part of the Microsoft Software & Systems Academy
 - Simplify equipment inventory management.
 - Track equipment availability and status.
 - Maintain transaction history.
-- Demonstrate object-oriented programming principles.
-- Provide a user-friendly graphical interface.
+- Demonstrate object oriented programming principles.
+- Provide a user friendly graphical interface.
 
 ## Features
 
@@ -60,7 +60,6 @@ business logic, data models, and local storage.
 - Presentation Layer: Windows Forms
 - Business Logic: InventoryManager
 - Model Layer: Equipment and Transaction classes
-- Data Storage: JSON files
 
 ```mermaid
 flowchart TD
